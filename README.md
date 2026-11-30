@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0344-reverse-string](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/0344-reverse-string) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Array
 |  |
 | ------- |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2465-number-of-distinct-averages](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2465-number-of-distinct-averages) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2465-number-of-distinct-averages](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2465-number-of-distinct-averages) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -98,4 +101,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+## Simulation
+|  |
+| ------- |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/akash-gupta69/Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 <!---LeetCode Topics End-->
